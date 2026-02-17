@@ -1,0 +1,7 @@
+requests
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+tenacity
+streamlit
+pandas
